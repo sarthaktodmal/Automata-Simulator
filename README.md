@@ -19,7 +19,7 @@ Automata Simulator is an interactive tool for designing and testing FA. Users ca
 
 ## Deployment
 
-The Automata Simulator is hosted on GitHub Pages. You can visit the simulator at: [Automata Simulator](https://sarthaktodmal.github.io/AutomataSimulator/)
+The Automata Simulator is hosted on GitHub Pages. You can visit the simulator at: [Automata Simulator](https://automatasimulator.vercel.app/)
 
 ## Usage
 
